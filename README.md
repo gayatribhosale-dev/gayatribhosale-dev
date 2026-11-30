@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi there, I'm Gayatri Bhosale! 👋
 
-<!--
-**gayatribhosale-dev/gayatribhosale-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩‍💻 About Me
 
-Here are some ideas to get you started:
+- 🎓 I'm a B.Tech student.
+- 🌱 Currently learning Java, Python and Machine Learning.
+- 💡 Interested in technology, programming and problem-solving.
+- 🚀 I enjoy learning new things and building projects.
+- 📚 Always learning and improving my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Technical Skills
+
+- Java
+- Python
+- Machine Learning
+- Deep Learning
+- SQL
+- HTML & CSS
+
+🎯 My Goals
+
+- Improve my programming skills.
+- Build practical projects.
+- Explore new technologies.
+- Grow as a developer.
+
+📌 My Projects
+
+Coming Soon! Stay tuned.
+
+✨ Thanks for visiting my profile!
