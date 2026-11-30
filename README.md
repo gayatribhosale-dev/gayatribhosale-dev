@@ -8,14 +8,11 @@ Hi there, I'm Gayatri Bhosale! 👋
 - 🚀 I enjoy learning new things and building projects.
 - 📚 Always learning and improving my skills.
 
-🛠️ Technical Skills
+🌱 Currently Learning
+- Exploring programming and technology.
+- Building my technical foundation.
+- Learning through practice and projects.
 
-- Java
-- Python
-- Machine Learning
-- Deep Learning
-- SQL
-- HTML & CSS
 
 🎯 My Goals
 
